@@ -53,6 +53,26 @@
       "source": "MED"
     },
     {
+      "pmid": "42834659",
+      "pmcid": "PMC13644625",
+      "doi": "10.1080/21505594.2026.2739091",
+      "title": "Gut microbiota and metabolic characteristics in PWHIV with metabolic dysfunction-associated steatotic liver disease (MASLD)",
+      "year": "2027",
+      "journal": "Virulence",
+      "first_author": "Liu H",
+      "source": "MED"
+    },
+    {
+      "pmid": "42835072",
+      "pmcid": "PMC13634900",
+      "doi": "10.1016/j.bioactmat.2026.09.016",
+      "title": "Targeted inhibition of inflammatory liver macrophages with a multifunctional nanoparticle ameliorates metabolic dysfunction-associated steatohepatitis",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "Chen K",
+      "source": "MED"
+    },
+    {
       "pmid": "42839367",
       "pmcid": "PMC13652057",
       "doi": "10.1080/21505594.2026.2739074",
@@ -83,16 +103,6 @@
       "source": "MED"
     },
     {
-      "pmid": "42898456",
-      "pmcid": "PMC13677775",
-      "doi": "10.1016/j.gendis.2026.102148",
-      "title": "Echinocystic acid inhibits the growth of human bladder cancer cells by suppressing AKT1/GSKβ/β-Catenin signaling and synergizes with gemcitabine",
-      "year": "2027",
-      "journal": "Genes Dis",
-      "first_author": "Han X",
-      "source": "MED"
-    },
-    {
       "pmid": "42898573",
       "pmcid": "PMC13677967",
       "doi": "10.1016/j.bioactmat.2026.09.035",
@@ -110,26 +120,6 @@
       "year": "2027",
       "journal": "Bioact Mater",
       "first_author": "Chen Y",
-      "source": "MED"
-    },
-    {
-      "pmid": "42898715",
-      "pmcid": "PMC13678048",
-      "doi": "10.1016/j.gendis.2026.102382",
-      "title": "Glis1 regulates metabolic programming by promoting H3K18 lactylation to alleviate neuronal senescence following spinal cord injury",
-      "year": "2027",
-      "journal": "Genes Dis",
-      "first_author": "Li D",
-      "source": "MED"
-    },
-    {
-      "pmid": "42899164",
-      "pmcid": "PMC13679308",
-      "doi": "10.1016/j.gendis.2026.102444",
-      "title": "Betaine alleviates renal osteodystrophy by stabilizing ABCG1 mRNA to inhibit HMOX1-mediated ferroptosis in BMSCs",
-      "year": "2027",
-      "journal": "Genes Dis",
-      "first_author": "Li X",
       "source": "MED"
     },
     {
@@ -273,16 +263,6 @@
       "source": "MED"
     },
     {
-      "pmid": "42959986",
-      "pmcid": "PMC13718892",
-      "doi": "10.1016/j.bioactmat.2026.08.057",
-      "title": "Injectable bioactive glass hydrogels orchestrate metalloimmunotherapy by depleting pathogenic B cells and rescuing bone in rheumatoid arthritis",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Yan Z",
-      "source": "MED"
-    },
-    {
       "pmid": "42960302",
       "pmcid": "PMC13718865",
       "doi": "10.1016/j.bioactmat.2026.10.009",
@@ -333,16 +313,6 @@
       "source": "MED"
     },
     {
-      "pmid": "43012745",
-      "pmcid": "PMC13753874",
-      "doi": "10.1083/jcb.202604185",
-      "title": "The Cxcl14 chemokine defines pioneer axon guidance and early circuit assembly in the inner ear",
-      "year": "2027",
-      "journal": "J Cell Biol",
-      "first_author": "Rumbo M",
-      "source": "MED"
-    },
-    {
       "pmid": "43022420",
       "pmcid": "PMC13755589",
       "doi": "10.1016/j.synbio.2026.10.007",
@@ -370,16 +340,6 @@
       "year": "2027",
       "journal": "Genes Dis",
       "first_author": "Wu Q",
-      "source": "MED"
-    },
-    {
-      "pmid": "43023980",
-      "pmcid": "PMC13762749",
-      "doi": "10.1083/jcb.202601076",
-      "title": "ESCRT-III assembly restores membrane tension in micron-scale plasma membrane repair",
-      "year": "2027",
-      "journal": "J Cell Biol",
-      "first_author": "Meng X",
       "source": "MED"
     },
     {
@@ -443,16 +403,6 @@
       "source": "MED"
     },
     {
-      "pmid": "43039660",
-      "pmcid": "PMC13773824",
-      "doi": "10.26508/lsa.202603861",
-      "title": "Label-free multi-metric pipeline for reproducible clustering of single-cell RNA-seq cell types",
-      "year": "2027",
-      "journal": "Life Sci Alliance",
-      "first_author": "Yousef Z",
-      "source": "MED"
-    },
-    {
       "pmid": "43041590",
       "pmcid": "PMC13771462",
       "doi": "10.1016/j.bioactmat.2026.10.031",
@@ -500,6 +450,56 @@
       "year": "2027",
       "journal": "Bioact Mater",
       "first_author": "Liu M",
+      "source": "MED"
+    },
+    {
+      "pmid": "43055633",
+      "pmcid": "PMC13784288",
+      "doi": "10.70962/jhi.20260200",
+      "title": "The R293Q substitution suppresses the constitutive activity of SAVI-STING",
+      "year": "2027",
+      "journal": "J Hum Immun",
+      "first_author": "Siao SY",
+      "source": "MED"
+    },
+    {
+      "pmid": "43061382",
+      "pmcid": "PMC13782902",
+      "doi": "10.1016/j.jcte.2026.100459",
+      "title": "Time to clinically significant sudomotor impairment in adults with recent diagnosis of diabetes: a longitudinal survival analysis",
+      "year": "2027",
+      "journal": "J Clin Transl Endocrinol",
+      "first_author": "García-Ulloa AC",
+      "source": "MED"
+    },
+    {
+      "pmid": "43061383",
+      "pmcid": "PMC13782941",
+      "doi": "10.1016/j.bioactmat.2026.11.008",
+      "title": "ROS-responsive Se@HSC-DIA enables local drug delivery and modulates CD44&lt;sup&gt;high&lt;/sup&gt; inflammatory nucleus pulposus cell states in intervertebral disc degeneration",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "Huang Y",
+      "source": "MED"
+    },
+    {
+      "pmid": "43061467",
+      "pmcid": "PMC13783242",
+      "doi": "10.1016/j.gendis.2026.102139",
+      "title": "The TGF-β/SMAD4 signaling pathway promotes the progression of papillary thyroid cancer by regulating IGF2BP2-mediated m6A modification of SPRY1 mRNA",
+      "year": "2027",
+      "journal": "Genes Dis",
+      "first_author": "Zeng Y",
+      "source": "MED"
+    },
+    {
+      "pmid": "43061493",
+      "pmcid": "PMC13783254",
+      "doi": "10.1016/j.synbio.2026.10.015",
+      "title": "&lt;i&gt;De novo&lt;/i&gt; biosynthesis of meroterpenoid grifolic acid in &lt;i&gt;Yarrowia lipolytica&lt;/i&gt;",
+      "year": "2027",
+      "journal": "Synth Syst Biotechnol",
+      "first_author": "Hong Y",
       "source": "MED"
     }
   ]
