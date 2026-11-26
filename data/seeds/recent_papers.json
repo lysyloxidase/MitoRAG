@@ -3,16 +3,6 @@
   "count": 50,
   "papers": [
     {
-      "pmid": "42571346",
-      "pmcid": "PMC13451854",
-      "doi": "10.1016/j.synbio.2026.07.004",
-      "title": "Transfer of chloroplast &lt;i&gt;rbcL&lt;/i&gt; and &lt;i&gt;atpB&lt;/i&gt; genes to nucleus enables partial rescue of photoautotrophic growth of Chlamydomonas",
-      "year": "2027",
-      "journal": "Synth Syst Biotechnol",
-      "first_author": "Shi W",
-      "source": "MED"
-    },
-    {
       "pmid": "42602676",
       "pmcid": "PMC13475702",
       "doi": "10.1016/j.synbio.2026.07.002",
@@ -80,6 +70,36 @@
       "year": "2027",
       "journal": "Virulence",
       "first_author": "Ji Z",
+      "source": "MED"
+    },
+    {
+      "pmid": "42861280",
+      "pmcid": "PMC13654549",
+      "doi": "10.1016/j.bioactmat.2026.09.018",
+      "title": "An ultrasound-responsive hydrogel with piezoelectric-enhanced bioelectric-vesicular coupling alleviates mitochondrial dysfunction and inflammation for osteoarthritis therapy",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "Zhang Z",
+      "source": "MED"
+    },
+    {
+      "pmid": "42876555",
+      "pmcid": "PMC13661223",
+      "doi": "10.1016/j.bioactmat.2026.09.030",
+      "title": "Reprogramming NOX4-associated ferro-aging with an iron-chelating senescent-cell-targeted therapy for intervertebral disc degeneration",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "Wang J",
+      "source": "MED"
+    },
+    {
+      "pmid": "42894734",
+      "pmcid": "PMC13677056",
+      "doi": "10.1016/j.bioactmat.2026.09.041",
+      "title": "Injectable mRNA-engineered short fibers deliver temporally coupled mechano-genetic signals to reprogram Schwann cell cytoskeleton for nerve repair",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "Lin J",
       "source": "MED"
     },
     {
@@ -450,26 +470,6 @@
       "year": "2027",
       "journal": "Bioact Mater",
       "first_author": "Liu M",
-      "source": "MED"
-    },
-    {
-      "pmid": "43055633",
-      "pmcid": "PMC13784288",
-      "doi": "10.70962/jhi.20260200",
-      "title": "The R293Q substitution suppresses the constitutive activity of SAVI-STING",
-      "year": "2027",
-      "journal": "J Hum Immun",
-      "first_author": "Siao SY",
-      "source": "MED"
-    },
-    {
-      "pmid": "43061382",
-      "pmcid": "PMC13782902",
-      "doi": "10.1016/j.jcte.2026.100459",
-      "title": "Time to clinically significant sudomotor impairment in adults with recent diagnosis of diabetes: a longitudinal survival analysis",
-      "year": "2027",
-      "journal": "J Clin Transl Endocrinol",
-      "first_author": "García-Ulloa AC",
       "source": "MED"
     },
     {
