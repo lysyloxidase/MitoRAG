@@ -3,16 +3,6 @@
   "count": 50,
   "papers": [
     {
-      "pmid": "42602676",
-      "pmcid": "PMC13475702",
-      "doi": "10.1016/j.synbio.2026.07.002",
-      "title": "Toward engineered microbial chassis for growth-production balancing",
-      "year": "2027",
-      "journal": "Synth Syst Biotechnol",
-      "first_author": "Xia H",
-      "source": "MED"
-    },
-    {
       "pmid": "42701464",
       "pmcid": "PMC13545395",
       "doi": "10.1016/j.synbio.2026.08.009",
@@ -500,6 +490,16 @@
       "year": "2027",
       "journal": "Synth Syst Biotechnol",
       "first_author": "Hong Y",
+      "source": "MED"
+    },
+    {
+      "pmid": "43101580",
+      "pmcid": "PMC13811754",
+      "doi": "10.1016/j.bioactmat.2026.09.034",
+      "title": "Transcutaneous thermal gradients activate Ag&lt;sub&gt;2&lt;/sub&gt;Se thermoelectric coatings to suppress pin-site infection and mitigate pin-loosening risk",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "Luo Y",
       "source": "MED"
     }
   ]
