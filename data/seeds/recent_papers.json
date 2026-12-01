@@ -13,16 +13,6 @@
       "source": "MED"
     },
     {
-      "pmid": "42828281",
-      "pmcid": "PMC13632224",
-      "doi": "10.1016/j.bioactmat.2026.08.040",
-      "title": "In situ bioactive nanocoating enables transocular delivery of permeable drug for dual-location intervention of ocular surface and fundus disorders",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Wang Z",
-      "source": "MED"
-    },
-    {
       "pmid": "42831006",
       "pmcid": "PMC13634291",
       "doi": "10.1016/j.synbio.2026.09.006",
@@ -43,16 +33,6 @@
       "source": "MED"
     },
     {
-      "pmid": "42835072",
-      "pmcid": "PMC13634900",
-      "doi": "10.1016/j.bioactmat.2026.09.016",
-      "title": "Targeted inhibition of inflammatory liver macrophages with a multifunctional nanoparticle ameliorates metabolic dysfunction-associated steatohepatitis",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Chen K",
-      "source": "MED"
-    },
-    {
       "pmid": "42839367",
       "pmcid": "PMC13652057",
       "doi": "10.1080/21505594.2026.2739074",
@@ -60,46 +40,6 @@
       "year": "2027",
       "journal": "Virulence",
       "first_author": "Ji Z",
-      "source": "MED"
-    },
-    {
-      "pmid": "42861280",
-      "pmcid": "PMC13654549",
-      "doi": "10.1016/j.bioactmat.2026.09.018",
-      "title": "An ultrasound-responsive hydrogel with piezoelectric-enhanced bioelectric-vesicular coupling alleviates mitochondrial dysfunction and inflammation for osteoarthritis therapy",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Zhang Z",
-      "source": "MED"
-    },
-    {
-      "pmid": "42876555",
-      "pmcid": "PMC13661223",
-      "doi": "10.1016/j.bioactmat.2026.09.030",
-      "title": "Reprogramming NOX4-associated ferro-aging with an iron-chelating senescent-cell-targeted therapy for intervertebral disc degeneration",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Wang J",
-      "source": "MED"
-    },
-    {
-      "pmid": "42894734",
-      "pmcid": "PMC13677056",
-      "doi": "10.1016/j.bioactmat.2026.09.041",
-      "title": "Injectable mRNA-engineered short fibers deliver temporally coupled mechano-genetic signals to reprogram Schwann cell cytoskeleton for nerve repair",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Lin J",
-      "source": "MED"
-    },
-    {
-      "pmid": "42898399",
-      "pmcid": "PMC13677966",
-      "doi": "10.1016/j.bioactmat.2026.09.022",
-      "title": "Theranostic peptide-selenium hydrogel targeting NETs-mitochondrial dysfunction-pyroptosis axis for chronic diabetic wound repair",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Dan X",
       "source": "MED"
     },
     {
@@ -500,6 +440,66 @@
       "year": "2027",
       "journal": "Bioact Mater",
       "first_author": "Luo Y",
+      "source": "MED"
+    },
+    {
+      "pmid": "43105257",
+      "pmcid": "PMC13812953",
+      "doi": "10.1016/j.bioactmat.2026.09.013",
+      "title": "Arginine-calcium co-activation of TREM2+ macrophages combines with levofloxacin to accelerate infected diabetic wound healing",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "Liu P",
+      "source": "MED"
+    },
+    {
+      "pmid": "43105477",
+      "pmcid": "PMC13813838",
+      "doi": "10.1016/j.bioactmat.2026.11.012",
+      "title": "Targeted mitochondrial transfer by enucleated MSC-derived microvesicles restores foam macrophage homeostasis to attenuate atherosclerotic progression",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "Liu S",
+      "source": "MED"
+    },
+    {
+      "pmid": "43105712",
+      "pmcid": "PMC13814594",
+      "doi": "10.1016/j.bioactmat.2026.10.036",
+      "title": "A prostate-specific membrane antigen-targeted nanoplatform for synergistic prostate cancer therapy through androgen receptor transcriptional repression and self-reinforcing chemodynamic pathway",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "Guan W",
+      "source": "MED"
+    },
+    {
+      "pmid": "43105786",
+      "pmcid": "PMC13813831",
+      "doi": "10.1016/j.bioactmat.2026.11.002",
+      "title": "Light-activated thylakoid nanocarriers for restarting the mitochondrial engine in bone cells promote regeneration of osteoporotic bone",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "Yang F",
+      "source": "MED"
+    },
+    {
+      "pmid": "43106019",
+      "pmcid": "PMC13814595",
+      "doi": "10.1016/j.bioactmat.2026.11.015",
+      "title": "An injectable multifunctional hydrogel for targeted microenvironment regulation in diabetic meibomian gland dysfunction",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "Zhong Y",
+      "source": "MED"
+    },
+    {
+      "pmid": "43106022",
+      "pmcid": "PMC13814529",
+      "doi": "10.1016/j.bioactmat.2026.07.007",
+      "title": "A copper(II) complex-based cuproptosis-inducing system regulating metabolism and homeostasis for antitumor therapy",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "Guo C",
       "source": "MED"
     }
   ]
