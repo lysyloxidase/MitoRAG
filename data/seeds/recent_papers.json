@@ -43,46 +43,6 @@
       "source": "MED"
     },
     {
-      "pmid": "42898451",
-      "pmcid": "PMC13678013",
-      "doi": "10.1016/j.bioactmat.2026.10.002",
-      "title": "Advanced cell-instructive bio-inks: Engineering multiscale niches for functional tissue formation",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Ng WL",
-      "source": "MED"
-    },
-    {
-      "pmid": "42898573",
-      "pmcid": "PMC13677967",
-      "doi": "10.1016/j.bioactmat.2026.09.035",
-      "title": "Reprogramming pathological secretory phenotype of chondrocytes inhibits neurovascular invasion for osteoarthritis treatment",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Yuan X",
-      "source": "MED"
-    },
-    {
-      "pmid": "42898639",
-      "pmcid": "PMC13677969",
-      "doi": "10.1016/j.bioactmat.2026.10.003",
-      "title": "Cytotoxic T lymphocyte-inspired nanotherapeutics chaperoning granzyme B for tumor immune remodeling",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Chen Y",
-      "source": "MED"
-    },
-    {
-      "pmid": "42899179",
-      "pmcid": "PMC13679311",
-      "doi": "10.1016/j.bioactmat.2026.09.043",
-      "title": "DNA-adsorbing nanozyme hydrogel reprograms the immuno-oxidative microenvironment to support stem cell-based cartilage repair in osteoarthritis",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Yu H",
-      "source": "MED"
-    },
-    {
       "pmid": "42903901",
       "pmcid": "PMC13682491",
       "doi": "10.1016/j.bioactmat.2026.10.004",
@@ -433,6 +393,36 @@
       "source": "MED"
     },
     {
+      "pmid": "43066064",
+      "pmcid": "PMC13786179",
+      "doi": "10.1016/j.synbio.2026.10.014",
+      "title": "Synthetic CO&lt;sub&gt;2&lt;/sub&gt;-fixation pathway empowers &lt;i&gt;Yarrowia lipolytica&lt;/i&gt; for high-performance succinic acid biosynthesis",
+      "year": "2027",
+      "journal": "Synth Syst Biotechnol",
+      "first_author": "Sun T",
+      "source": "MED"
+    },
+    {
+      "pmid": "43068025",
+      "pmcid": "PMC13788675",
+      "doi": "10.1016/j.gendis.2026.102237",
+      "title": "Role of N6-methyladenosine modification in pulmonary diseases",
+      "year": "2027",
+      "journal": "Genes Dis",
+      "first_author": "Diao S",
+      "source": "MED"
+    },
+    {
+      "pmid": "43068047",
+      "pmcid": "PMC13788622",
+      "doi": "10.1016/j.bioactmat.2026.10.005",
+      "title": "Cyborg bacteria as semi-living organelles for the augmentation of mammalian cells",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "Baghdasaryan O",
+      "source": "MED"
+    },
+    {
       "pmid": "43101580",
       "pmcid": "PMC13811754",
       "doi": "10.1016/j.bioactmat.2026.09.034",
@@ -500,6 +490,16 @@
       "year": "2027",
       "journal": "Bioact Mater",
       "first_author": "Guo C",
+      "source": "MED"
+    },
+    {
+      "pmid": "43107310",
+      "pmcid": "PMC13815636",
+      "doi": "10.1016/j.bioactmat.2026.10.040",
+      "title": "Bioactive mitochondria-targeted nanomedicines for cancer therapy: controlled activation, organelle bioactivity, and translational design",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "Zhang X",
       "source": "MED"
     }
   ]
