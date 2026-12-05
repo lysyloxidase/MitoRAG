@@ -43,16 +43,6 @@
       "source": "MED"
     },
     {
-      "pmid": "42903901",
-      "pmcid": "PMC13682491",
-      "doi": "10.1016/j.bioactmat.2026.10.004",
-      "title": "Surface-modified 3D-printed sphene scaffolds for photothermal osteosarcoma therapy and osteogenic stimulation",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Bigham A",
-      "source": "MED"
-    },
-    {
       "pmid": "42904193",
       "pmcid": "PMC13682475",
       "doi": "10.1016/j.bioactmat.2026.09.048",
@@ -500,6 +490,16 @@
       "year": "2027",
       "journal": "Bioact Mater",
       "first_author": "Zhang X",
+      "source": "MED"
+    },
+    {
+      "pmid": "43135327",
+      "pmcid": "PMC13830942",
+      "doi": "10.1016/j.reth.2026.101208",
+      "title": "From vascular failure to biological repair: Mesenchymal stem cell strategies in osteonecrosis of the femoral head",
+      "year": "2027",
+      "journal": "Regen Ther",
+      "first_author": "Habiba UE",
       "source": "MED"
     }
   ]
