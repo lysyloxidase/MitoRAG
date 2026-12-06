@@ -43,16 +43,6 @@
       "source": "MED"
     },
     {
-      "pmid": "42904193",
-      "pmcid": "PMC13682475",
-      "doi": "10.1016/j.bioactmat.2026.09.048",
-      "title": "Guanidine-quaternary ammonium polymer-derived carbon dots differentially modulate bacterial respiration and osteoblast mitochondria to resolve infection and foster osteointegration",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Bai X",
-      "source": "MED"
-    },
-    {
       "pmid": "42909393",
       "pmcid": "PMC13685005",
       "doi": "10.1016/j.bioactmat.2026.09.044",
@@ -490,6 +480,16 @@
       "year": "2027",
       "journal": "Bioact Mater",
       "first_author": "Zhang X",
+      "source": "MED"
+    },
+    {
+      "pmid": "43134679",
+      "pmcid": "PMC13830688",
+      "doi": "10.1007/s40200-026-02100-5",
+      "title": "Neurovascular degeneration in diabetic retinopathy: a review of experimental models, diagnosis and therapeutic advances",
+      "year": "2027",
+      "journal": "J Diabetes Metab Disord",
+      "first_author": "Olowosoke CB",
       "source": "MED"
     },
     {
