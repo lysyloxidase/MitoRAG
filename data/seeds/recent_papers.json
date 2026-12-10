@@ -43,26 +43,6 @@
       "source": "MED"
     },
     {
-      "pmid": "42909393",
-      "pmcid": "PMC13685005",
-      "doi": "10.1016/j.bioactmat.2026.09.044",
-      "title": "A spatiotemporally programmed bioactive scaffold for orbital reconstruction",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Shen W",
-      "source": "MED"
-    },
-    {
-      "pmid": "42910095",
-      "pmcid": "PMC13685003",
-      "doi": "10.1016/j.bioactmat.2026.09.020",
-      "title": "Microenvironmental barriers to healing in osteoradionecrosis and opportunities for regenerative intervention",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "La Croix AE",
-      "source": "MED"
-    },
-    {
       "pmid": "42921389",
       "pmcid": "PMC13693071",
       "doi": "10.1016/j.synbio.2026.10.003",
@@ -70,56 +50,6 @@
       "year": "2027",
       "journal": "Synth Syst Biotechnol",
       "first_author": "Li C",
-      "source": "MED"
-    },
-    {
-      "pmid": "42927122",
-      "pmcid": "PMC13694767",
-      "doi": "10.1016/j.bioactmat.2026.10.006",
-      "title": "Targeting the lactate/P300/H3K18la epigenetic pathway with a mechanoadaptive biomimetic hydrogel to suppress traumatic tendon heterotopic ossification",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Feng H",
-      "source": "MED"
-    },
-    {
-      "pmid": "42936108",
-      "pmcid": "PMC13696767",
-      "doi": "10.1016/j.bioactmat.2026.09.036",
-      "title": "Mitochondria-rich cytochalasomes as an intravenously deliverable vesicle platform for ischemic heart disease",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Gao X",
-      "source": "MED"
-    },
-    {
-      "pmid": "42953337",
-      "pmcid": "PMC13715423",
-      "doi": "10.1016/j.bioactmat.2026.10.020",
-      "title": "Heterojunction nanozyme achieve highly efficient antibacterial by cuproptosis-like death and ferroptosis-like death",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Wang W",
-      "source": "MED"
-    },
-    {
-      "pmid": "42953726",
-      "pmcid": "PMC13715420",
-      "doi": "10.1016/j.bioactmat.2026.10.022",
-      "title": "Microglia-targeted delivery of MCC950 suppresses NLRP3-IL-18-mediated neuroinflammation and retinal injury in retinal vein occlusion",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Xue X",
-      "source": "MED"
-    },
-    {
-      "pmid": "42959279",
-      "pmcid": "PMC13717038",
-      "doi": "10.1016/j.bioactmat.2026.09.039",
-      "title": "Trans-endplate delivery of arginine-based poly (ester amide) for structure-preserving therapy of intervertebral disc degeneration",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Ling Z",
       "source": "MED"
     },
     {
@@ -500,6 +430,76 @@
       "year": "2027",
       "journal": "Regen Ther",
       "first_author": "Habiba UE",
+      "source": "MED"
+    },
+    {
+      "pmid": "43140441",
+      "pmcid": "PMC13833514",
+      "doi": "10.1016/j.ocarto.2026.100895",
+      "title": "Single-cell RNA sequencing elucidates the divergent response of human osteoarthritic chondrocyte subsets to transforming growth factor Beta 1",
+      "year": "2027",
+      "journal": "Osteoarthr Cartil Open",
+      "first_author": "Veldman J",
+      "source": "MED"
+    },
+    {
+      "pmid": "43141733",
+      "pmcid": "PMC13835423",
+      "doi": "10.1016/j.gendis.2026.102150",
+      "title": "Histone modifications in cardiovascular diseases: Mechanisms and therapies",
+      "year": "2027",
+      "journal": "Genes Dis",
+      "first_author": "Zhao Q",
+      "source": "MED"
+    },
+    {
+      "pmid": "43141761",
+      "pmcid": "PMC13835427",
+      "doi": "10.1016/j.ocarto.2026.100837",
+      "title": "Role of ACTN4 in disulfidptosis-mediated intervertebral disc degeneration: Insights from mendelian randomization analysis",
+      "year": "2027",
+      "journal": "Osteoarthr Cartil Open",
+      "first_author": "Cai X",
+      "source": "MED"
+    },
+    {
+      "pmid": "43141798",
+      "pmcid": "PMC13835539",
+      "doi": "10.1016/j.reth.2026.101202",
+      "title": "Hypoxic culture enhances primary isolation efficiency of menstrual blood-derived mesenchymal stromal cells while maintaining functional integrity",
+      "year": "2027",
+      "journal": "Regen Ther",
+      "first_author": "Awano-Kim S",
+      "source": "MED"
+    },
+    {
+      "pmid": "43150944",
+      "pmcid": "PMC13841325",
+      "doi": "10.1016/j.bioactmat.2026.11.023",
+      "title": "A mitochondria-targeted peptide nanomedicine rejuvenates aged bone regeneration by restoring mitochondrial homeostasis and reversing cellular senescence",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "Shi G",
+      "source": "MED"
+    },
+    {
+      "pmid": "43151998",
+      "pmcid": "PMC13843343",
+      "doi": "10.1016/j.ocarto.2026.100904",
+      "title": "DPP4 downregulation and GIPR induction during TGF-β-driven chondrogenic differentiation of human bone marrow stromal cells: A secondary transcriptomic analysis",
+      "year": "2027",
+      "journal": "Osteoarthr Cartil Open",
+      "first_author": "Granados-Montiel J",
+      "source": "MED"
+    },
+    {
+      "pmid": "43152017",
+      "pmcid": "PMC13843368",
+      "doi": "10.1016/j.bioactmat.2026.11.029",
+      "title": "Bioactive citrate-based nanoagents for attenuating retinal degeneration",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "He J",
       "source": "MED"
     }
   ]
