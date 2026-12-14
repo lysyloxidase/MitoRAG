@@ -83,16 +83,6 @@
       "source": "MED"
     },
     {
-      "pmid": "43036720",
-      "pmcid": "PMC13770623",
-      "doi": "10.1016/j.gendis.2026.102255",
-      "title": "Skin secretion of Andrias davidianus aqueous extract delays skin aging by suppressing the MAPK pathway",
-      "year": "2027",
-      "journal": "Genes Dis",
-      "first_author": "Zhou R",
-      "source": "MED"
-    },
-    {
       "pmid": "43041590",
       "pmcid": "PMC13771462",
       "doi": "10.1016/j.bioactmat.2026.10.031",
@@ -460,6 +450,16 @@
       "year": "2027",
       "journal": "Bioact Mater",
       "first_author": "Shang Y",
+      "source": "MED"
+    },
+    {
+      "pmid": "43169712",
+      "pmcid": "PMC13854794",
+      "doi": "10.1016/j.bioactmat.2026.11.024",
+      "title": "Fe-Cu co-doped electron pump coating amplifies bacteria starvation for infected bone repair of implants",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "Liu X",
       "source": "MED"
     },
     {
