@@ -93,16 +93,6 @@
       "source": "MED"
     },
     {
-      "pmid": "43041594",
-      "pmcid": "PMC13771445",
-      "doi": "10.1016/j.gendis.2026.102164",
-      "title": "The NEIL DNA glycosylase family: Molecular mechanisms, disease relevance, and therapeutic potential",
-      "year": "2027",
-      "journal": "Genes Dis",
-      "first_author": "Ma C",
-      "source": "MED"
-    },
-    {
       "pmid": "43041607",
       "pmcid": "PMC13771463",
       "doi": "10.1016/j.bioactmat.2026.10.033",
@@ -143,16 +133,6 @@
       "source": "MED"
     },
     {
-      "pmid": "43061467",
-      "pmcid": "PMC13783242",
-      "doi": "10.1016/j.gendis.2026.102139",
-      "title": "The TGF-β/SMAD4 signaling pathway promotes the progression of papillary thyroid cancer by regulating IGF2BP2-mediated m6A modification of SPRY1 mRNA",
-      "year": "2027",
-      "journal": "Genes Dis",
-      "first_author": "Zeng Y",
-      "source": "MED"
-    },
-    {
       "pmid": "43061493",
       "pmcid": "PMC13783254",
       "doi": "10.1016/j.synbio.2026.10.015",
@@ -170,36 +150,6 @@
       "year": "2027",
       "journal": "Synth Syst Biotechnol",
       "first_author": "Sun T",
-      "source": "MED"
-    },
-    {
-      "pmid": "43068025",
-      "pmcid": "PMC13788675",
-      "doi": "10.1016/j.gendis.2026.102237",
-      "title": "Role of N6-methyladenosine modification in pulmonary diseases",
-      "year": "2027",
-      "journal": "Genes Dis",
-      "first_author": "Diao S",
-      "source": "MED"
-    },
-    {
-      "pmid": "43068047",
-      "pmcid": "PMC13788622",
-      "doi": "10.1016/j.bioactmat.2026.10.005",
-      "title": "Cyborg bacteria as semi-living organelles for the augmentation of mammalian cells",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Baghdasaryan O",
-      "source": "MED"
-    },
-    {
-      "pmid": "43101580",
-      "pmcid": "PMC13811754",
-      "doi": "10.1016/j.bioactmat.2026.09.034",
-      "title": "Transcutaneous thermal gradients activate Ag&lt;sub&gt;2&lt;/sub&gt;Se thermoelectric coatings to suppress pin-site infection and mitigate pin-loosening risk",
-      "year": "2027",
-      "journal": "Bioact Mater",
-      "first_author": "Luo Y",
       "source": "MED"
     },
     {
@@ -280,16 +230,6 @@
       "year": "2027",
       "journal": "J Diabetes Metab Disord",
       "first_author": "Olowosoke CB",
-      "source": "MED"
-    },
-    {
-      "pmid": "43135327",
-      "pmcid": "PMC13830942",
-      "doi": "10.1016/j.reth.2026.101208",
-      "title": "From vascular failure to biological repair: Mesenchymal stem cell strategies in osteonecrosis of the femoral head",
-      "year": "2027",
-      "journal": "Regen Ther",
-      "first_author": "Habiba UE",
       "source": "MED"
     },
     {
@@ -423,6 +363,16 @@
       "source": "MED"
     },
     {
+      "pmid": "43164340",
+      "pmcid": "PMC13873064",
+      "doi": "10.1080/21645698.2026.2773187",
+      "title": "Engineering herbicide tolerance through genome editing: molecular mechanisms, technological generations, and prospects for canola improvement",
+      "year": "2027",
+      "journal": "GM Crops Food",
+      "first_author": "Nadeem A",
+      "source": "MED"
+    },
+    {
       "pmid": "43169268",
       "pmcid": "PMC13852697",
       "doi": "10.1016/j.gendis.2026.102275",
@@ -500,6 +450,56 @@
       "year": "2027",
       "journal": "Bioact Mater",
       "first_author": "Chogan F",
+      "source": "MED"
+    },
+    {
+      "pmid": "43182374",
+      "pmcid": "PMC13863988",
+      "doi": "10.1016/j.bbrep.2026.102927",
+      "title": "Current understanding of Selenoprotein H as a thioredoxin-like selenoprotein",
+      "year": "2027",
+      "journal": "Biochem Biophys Rep",
+      "first_author": "Apalowo OE",
+      "source": "MED"
+    },
+    {
+      "pmid": "43182523",
+      "pmcid": "PMC13863981",
+      "doi": "10.1016/j.bbrep.2026.102922",
+      "title": "Dominant-negative IF1 induces unstable bioenergetic states and mitochondrial loss in keratinocytes",
+      "year": "2027",
+      "journal": "Biochem Biophys Rep",
+      "first_author": "Fujita T",
+      "source": "MED"
+    },
+    {
+      "pmid": "43195429",
+      "pmcid": "PMC13870826",
+      "doi": "10.1016/j.jtauto.2026.100420",
+      "title": "HEp-2 immunofluorescence patterns complement disease-specific autoantibodies in primary biliary cholangitis",
+      "year": "2027",
+      "journal": "J Transl Autoimmun",
+      "first_author": "Wu Z",
+      "source": "MED"
+    },
+    {
+      "pmid": "43201840",
+      "pmcid": "PMC13875216",
+      "doi": "10.1016/j.bbrep.2026.102930",
+      "title": "Alanyl aminopeptidase as a potential diagnostic and therapeutic target in carotid atherosclerotic plaques",
+      "year": "2027",
+      "journal": "Biochem Biophys Rep",
+      "first_author": "Zhou Q",
+      "source": "MED"
+    },
+    {
+      "pmid": "43202088",
+      "pmcid": "PMC13876385",
+      "doi": "10.1016/j.omtn.2026.103186",
+      "title": "A single-nucleotide change in the Kozak sequence enhances protein expression from IVT mRNA",
+      "year": "2027",
+      "journal": "Mol Ther Nucleic Acids",
+      "first_author": "Knol RA",
       "source": "MED"
     }
   ]
