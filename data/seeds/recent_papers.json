@@ -233,46 +233,6 @@
       "source": "MED"
     },
     {
-      "pmid": "43140441",
-      "pmcid": "PMC13833514",
-      "doi": "10.1016/j.ocarto.2026.100895",
-      "title": "Single-cell RNA sequencing elucidates the divergent response of human osteoarthritic chondrocyte subsets to transforming growth factor Beta 1",
-      "year": "2027",
-      "journal": "Osteoarthr Cartil Open",
-      "first_author": "Veldman J",
-      "source": "MED"
-    },
-    {
-      "pmid": "43141733",
-      "pmcid": "PMC13835423",
-      "doi": "10.1016/j.gendis.2026.102150",
-      "title": "Histone modifications in cardiovascular diseases: Mechanisms and therapies",
-      "year": "2027",
-      "journal": "Genes Dis",
-      "first_author": "Zhao Q",
-      "source": "MED"
-    },
-    {
-      "pmid": "43141761",
-      "pmcid": "PMC13835427",
-      "doi": "10.1016/j.ocarto.2026.100837",
-      "title": "Role of ACTN4 in disulfidptosis-mediated intervertebral disc degeneration: Insights from mendelian randomization analysis",
-      "year": "2027",
-      "journal": "Osteoarthr Cartil Open",
-      "first_author": "Cai X",
-      "source": "MED"
-    },
-    {
-      "pmid": "43141798",
-      "pmcid": "PMC13835539",
-      "doi": "10.1016/j.reth.2026.101202",
-      "title": "Hypoxic culture enhances primary isolation efficiency of menstrual blood-derived mesenchymal stromal cells while maintaining functional integrity",
-      "year": "2027",
-      "journal": "Regen Ther",
-      "first_author": "Awano-Kim S",
-      "source": "MED"
-    },
-    {
       "pmid": "43150944",
       "pmcid": "PMC13841325",
       "doi": "10.1016/j.bioactmat.2026.11.023",
@@ -500,6 +460,46 @@
       "year": "2027",
       "journal": "Mol Ther Nucleic Acids",
       "first_author": "Knol RA",
+      "source": "MED"
+    },
+    {
+      "pmid": "43203216",
+      "pmcid": "PMC13885647",
+      "doi": "10.1080/15592294.2026.2771587",
+      "title": "Epigenetic regulation in post-cardiac arrest syndrome: mechanisms, biomarkers, and translational prospects - a narrative review",
+      "year": "2027",
+      "journal": "Epigenetics",
+      "first_author": "Jiang ZH",
+      "source": "MED"
+    },
+    {
+      "pmid": "43214146",
+      "pmcid": "PMC13882493",
+      "doi": "10.1016/j.ocarto.2026.100920",
+      "title": "Protein response to ACL injury in humans show early cartilage remodeling and sex-specific effects",
+      "year": "2027",
+      "journal": "Osteoarthr Cartil Open",
+      "first_author": "Hernandez PA",
+      "source": "MED"
+    },
+    {
+      "pmid": "43214792",
+      "pmcid": "PMC13885064",
+      "doi": "10.1016/j.crmicr.2026.100692",
+      "title": "Century-scale environmental change restructures the foliar mycobiome of Scots pine",
+      "year": "2027",
+      "journal": "Curr Res Microb Sci",
+      "first_author": "Ren W",
+      "source": "MED"
+    },
+    {
+      "pmid": "43217391",
+      "pmcid": "PMC13887261",
+      "doi": "10.1016/j.omtn.2026.103183",
+      "title": "Cas9 immunogenicity and translational implications for CRISPR-Cas9- mediated gene therapy interventions",
+      "year": "2027",
+      "journal": "Mol Ther Nucleic Acids",
+      "first_author": "Arthur BB",
       "source": "MED"
     }
   ]
