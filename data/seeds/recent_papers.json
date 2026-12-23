@@ -243,16 +243,6 @@
       "source": "MED"
     },
     {
-      "pmid": "43151998",
-      "pmcid": "PMC13843343",
-      "doi": "10.1016/j.ocarto.2026.100904",
-      "title": "DPP4 downregulation and GIPR induction during TGF-β-driven chondrogenic differentiation of human bone marrow stromal cells: A secondary transcriptomic analysis",
-      "year": "2027",
-      "journal": "Osteoarthr Cartil Open",
-      "first_author": "Granados-Montiel J",
-      "source": "MED"
-    },
-    {
       "pmid": "43152017",
       "pmcid": "PMC13843368",
       "doi": "10.1016/j.bioactmat.2026.11.029",
@@ -260,16 +250,6 @@
       "year": "2027",
       "journal": "Bioact Mater",
       "first_author": "He J",
-      "source": "MED"
-    },
-    {
-      "pmid": "43157395",
-      "pmcid": "PMC13845890",
-      "doi": "10.1016/j.engmic.2026.100312",
-      "title": "Fragment inversion in &lt;i&gt;PT2&lt;/i&gt; induces ROS-mediated biosynthesis of novel NRPS-TPS dimers and affects cellular structures and gene transcription in &lt;i&gt;Thermomyces dupontii&lt;/i&gt;",
-      "year": "2027",
-      "journal": "Eng Microbiol",
-      "first_author": "Wang D",
       "source": "MED"
     },
     {
@@ -293,26 +273,6 @@
       "source": "MED"
     },
     {
-      "pmid": "43162622",
-      "pmcid": "PMC13847988",
-      "doi": "10.1016/j.vas.2026.100968",
-      "title": "Weighted single-step genome-wide association analysis reveals the genetic architecture of semen traits in Pradu Hang Dum chickens",
-      "year": "2027",
-      "journal": "Vet Anim Sci",
-      "first_author": "Juiputta J",
-      "source": "MED"
-    },
-    {
-      "pmid": "43163719",
-      "pmcid": "PMC13849355",
-      "doi": "10.1016/j.reth.2026.101210",
-      "title": "NAD&lt;sup&gt;+&lt;/sup&gt; activation rescues oxidative stress in aging periodontal ligament cells",
-      "year": "2027",
-      "journal": "Regen Ther",
-      "first_author": "Hashimoto K",
-      "source": "MED"
-    },
-    {
       "pmid": "43163900",
       "pmcid": "PMC13850501",
       "doi": "10.1016/j.bioactmat.2026.09.031",
@@ -330,6 +290,16 @@
       "year": "2027",
       "journal": "GM Crops Food",
       "first_author": "Nadeem A",
+      "source": "MED"
+    },
+    {
+      "pmid": "43165440",
+      "pmcid": "PMC13893336",
+      "doi": "10.1080/22221751.2026.2776761",
+      "title": "RHPN2 Facilitates viral factory expansion of African swine fever virus via pA151R-mediated F-actin rearrangement",
+      "year": "2027",
+      "journal": "Emerg Microbes Infect",
+      "first_author": "Li M",
       "source": "MED"
     },
     {
@@ -413,26 +383,6 @@
       "source": "MED"
     },
     {
-      "pmid": "43182374",
-      "pmcid": "PMC13863988",
-      "doi": "10.1016/j.bbrep.2026.102927",
-      "title": "Current understanding of Selenoprotein H as a thioredoxin-like selenoprotein",
-      "year": "2027",
-      "journal": "Biochem Biophys Rep",
-      "first_author": "Apalowo OE",
-      "source": "MED"
-    },
-    {
-      "pmid": "43182523",
-      "pmcid": "PMC13863981",
-      "doi": "10.1016/j.bbrep.2026.102922",
-      "title": "Dominant-negative IF1 induces unstable bioenergetic states and mitochondrial loss in keratinocytes",
-      "year": "2027",
-      "journal": "Biochem Biophys Rep",
-      "first_author": "Fujita T",
-      "source": "MED"
-    },
-    {
       "pmid": "43195429",
       "pmcid": "PMC13870826",
       "doi": "10.1016/j.jtauto.2026.100420",
@@ -440,26 +390,6 @@
       "year": "2027",
       "journal": "J Transl Autoimmun",
       "first_author": "Wu Z",
-      "source": "MED"
-    },
-    {
-      "pmid": "43201840",
-      "pmcid": "PMC13875216",
-      "doi": "10.1016/j.bbrep.2026.102930",
-      "title": "Alanyl aminopeptidase as a potential diagnostic and therapeutic target in carotid atherosclerotic plaques",
-      "year": "2027",
-      "journal": "Biochem Biophys Rep",
-      "first_author": "Zhou Q",
-      "source": "MED"
-    },
-    {
-      "pmid": "43202088",
-      "pmcid": "PMC13876385",
-      "doi": "10.1016/j.omtn.2026.103186",
-      "title": "A single-nucleotide change in the Kozak sequence enhances protein expression from IVT mRNA",
-      "year": "2027",
-      "journal": "Mol Ther Nucleic Acids",
-      "first_author": "Knol RA",
       "source": "MED"
     },
     {
@@ -473,16 +403,6 @@
       "source": "MED"
     },
     {
-      "pmid": "43214146",
-      "pmcid": "PMC13882493",
-      "doi": "10.1016/j.ocarto.2026.100920",
-      "title": "Protein response to ACL injury in humans show early cartilage remodeling and sex-specific effects",
-      "year": "2027",
-      "journal": "Osteoarthr Cartil Open",
-      "first_author": "Hernandez PA",
-      "source": "MED"
-    },
-    {
       "pmid": "43214792",
       "pmcid": "PMC13885064",
       "doi": "10.1016/j.crmicr.2026.100692",
@@ -493,13 +413,93 @@
       "source": "MED"
     },
     {
-      "pmid": "43217391",
-      "pmcid": "PMC13887261",
-      "doi": "10.1016/j.omtn.2026.103183",
-      "title": "Cas9 immunogenicity and translational implications for CRISPR-Cas9- mediated gene therapy interventions",
+      "pmid": "43219482",
+      "pmcid": "PMC13888935",
+      "doi": "10.1016/j.bioactmat.2026.11.037",
+      "title": "Metallo-immunotherapeutic nanoflowers coordinate cuproptosis and DNA damage to reprogram PD-L1/L2 and boost T cell immunity",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "Dai M",
+      "source": "MED"
+    },
+    {
+      "pmid": "43219509",
+      "pmcid": "PMC13888971",
+      "doi": "10.1016/j.bioactmat.2026.11.022",
+      "title": "Microchanneled hydrogel platform delivering M2 macrophages enables functional muscle regeneration via inhibiting HMGB1-TLR2 signaling",
+      "year": "2027",
+      "journal": "Bioact Mater",
+      "first_author": "Li Y",
+      "source": "MED"
+    },
+    {
+      "pmid": "43219578",
+      "pmcid": "PMC13889327",
+      "doi": "10.1016/j.fochms.2026.100479",
+      "title": "Pyruvate and succinate as fermentation-associated metabolites: insights into their effects on adipocyte differentiation and metabolism in an SGBS cell model",
+      "year": "2027",
+      "journal": "Food Chem (Oxf)",
+      "first_author": "Monteiro AR",
+      "source": "MED"
+    },
+    {
+      "pmid": "43219583",
+      "pmcid": "PMC13889291",
+      "doi": "10.1016/j.gendis.2025.101998",
+      "title": "SNCA inhibits breast cancer progression through TP53AIP1-p53-mediated mitochondrial apoptosis and suppression of cancer stemness",
+      "year": "2027",
+      "journal": "Genes Dis",
+      "first_author": "Wu Z",
+      "source": "MED"
+    },
+    {
+      "pmid": "43219585",
+      "pmcid": "PMC13889273",
+      "doi": "10.1016/j.ibneur.2026.12.002",
+      "title": "Electroacupuncture ameliorates sleep disturbance in rats through regulation of the PGC-1α/NRF1/TFAM signaling pathway",
+      "year": "2027",
+      "journal": "IBRO Neurosci Rep",
+      "first_author": "Wang J",
+      "source": "MED"
+    },
+    {
+      "pmid": "43219708",
+      "pmcid": "PMC13889429",
+      "doi": "10.1016/j.bbrep.2026.102924",
+      "title": "Multimodal evaluation of human colorectal tissue maintained under short-term hyperoxic ex vivo culture",
+      "year": "2027",
+      "journal": "Biochem Biophys Rep",
+      "first_author": "Lachowicz JI",
+      "source": "MED"
+    },
+    {
+      "pmid": "43219751",
+      "pmcid": "PMC13889468",
+      "doi": "10.1016/j.omtn.2026.103188",
+      "title": "Hyaluronan accumulation induced by Human Identical Sequences offers a broad-spectrum therapeutic strategy against virulent coronaviruses",
       "year": "2027",
       "journal": "Mol Ther Nucleic Acids",
-      "first_author": "Arthur BB",
+      "first_author": "Wu J",
+      "source": "MED"
+    },
+    {
+      "pmid": "43219759",
+      "pmcid": "PMC13889492",
+      "doi": "10.1016/j.cirep.2026.200329",
+      "title": "Long dsRNA in oyster activated a broad antiviral transcriptional response",
+      "year": "2027",
+      "journal": "Comp Immunol Rep",
+      "first_author": "Wang Y",
+      "source": "MED"
+    },
+    {
+      "pmid": "43219762",
+      "pmcid": "PMC13889541",
+      "doi": "10.1016/j.reth.2026.101233",
+      "title": "Comparative proteomic profiling of conditioned media from dental pulp stem cells and stem cells from human exfoliated deciduous teeth",
+      "year": "2027",
+      "journal": "Regen Ther",
+      "first_author": "Al-Sharabi N",
       "source": "MED"
     }
   ]
