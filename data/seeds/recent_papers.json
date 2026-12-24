@@ -463,16 +463,6 @@
       "source": "MED"
     },
     {
-      "pmid": "43219708",
-      "pmcid": "PMC13889429",
-      "doi": "10.1016/j.bbrep.2026.102924",
-      "title": "Multimodal evaluation of human colorectal tissue maintained under short-term hyperoxic ex vivo culture",
-      "year": "2027",
-      "journal": "Biochem Biophys Rep",
-      "first_author": "Lachowicz JI",
-      "source": "MED"
-    },
-    {
       "pmid": "43219751",
       "pmcid": "PMC13889468",
       "doi": "10.1016/j.omtn.2026.103188",
@@ -500,6 +490,16 @@
       "year": "2027",
       "journal": "Regen Ther",
       "first_author": "Al-Sharabi N",
+      "source": "MED"
+    },
+    {
+      "pmid": "43225102",
+      "pmcid": "PMC13889599",
+      "doi": "10.1016/j.omtn.2026.103196",
+      "title": "Biphasic dose response of circRNAs derived from cancer-resistant bat in human tumors",
+      "year": "2027",
+      "journal": "Mol Ther Nucleic Acids",
+      "first_author": "Liu P",
       "source": "MED"
     }
   ]
