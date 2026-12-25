@@ -463,16 +463,6 @@
       "source": "MED"
     },
     {
-      "pmid": "43219751",
-      "pmcid": "PMC13889468",
-      "doi": "10.1016/j.omtn.2026.103188",
-      "title": "Hyaluronan accumulation induced by Human Identical Sequences offers a broad-spectrum therapeutic strategy against virulent coronaviruses",
-      "year": "2027",
-      "journal": "Mol Ther Nucleic Acids",
-      "first_author": "Wu J",
-      "source": "MED"
-    },
-    {
       "pmid": "43219759",
       "pmcid": "PMC13889492",
       "doi": "10.1016/j.cirep.2026.200329",
@@ -483,23 +473,33 @@
       "source": "MED"
     },
     {
-      "pmid": "43219762",
-      "pmcid": "PMC13889541",
-      "doi": "10.1016/j.reth.2026.101233",
-      "title": "Comparative proteomic profiling of conditioned media from dental pulp stem cells and stem cells from human exfoliated deciduous teeth",
+      "pmid": "43224658",
+      "pmcid": "PMC13898530",
+      "doi": "10.1080/15384101.2026.2780380",
+      "title": "Loss of p27&lt;sup&gt;Kip1&lt;/sup&gt; causes metabolic reprogramming and is sufficient to induce a Warburg effect and glutamine addiction in untransformed cells",
       "year": "2027",
-      "journal": "Regen Ther",
-      "first_author": "Al-Sharabi N",
+      "journal": "Cell Cycle",
+      "first_author": "Rolland L",
       "source": "MED"
     },
     {
-      "pmid": "43225102",
-      "pmcid": "PMC13889599",
-      "doi": "10.1016/j.omtn.2026.103196",
-      "title": "Biphasic dose response of circRNAs derived from cancer-resistant bat in human tumors",
+      "pmid": "43225055",
+      "pmcid": "PMC13898570",
+      "doi": "10.1080/20565623.2026.2777825",
+      "title": "Surface-functionalized cellulose nanocrystals for precision injectable drug delivery",
       "year": "2027",
-      "journal": "Mol Ther Nucleic Acids",
-      "first_author": "Liu P",
+      "journal": "Future Sci OA",
+      "first_author": "Priya S",
+      "source": "MED"
+    },
+    {
+      "pmid": "43226727",
+      "pmcid": "PMC13898573",
+      "doi": "10.1080/13510002.2026.2781741",
+      "title": "Total superoxide dismutase and Intensive Care Unit length of stay in patients undergoing Coronary Artery Bypass surgery",
+      "year": "2027",
+      "journal": "Redox Rep",
+      "first_author": "Iswanti FC",
       "source": "MED"
     }
   ]
